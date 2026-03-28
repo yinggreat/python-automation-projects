@@ -1,0 +1,18 @@
+name: smoke-test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run automation smoke tests
+        run: |
+          python src/automation_tools/cli.py sales-report sample_data/sales.csv --output examples/sales_report.md
+          python src/automation_tools/cli.py format-notes sample_data/meeting_notes.txt --output examples/meeting_minutes.md

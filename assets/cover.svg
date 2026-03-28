@@ -1,0 +1,16 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" rx="32" fill="#111827"/>
+  <circle cx="1080" cy="140" r="190" fill="#F97316" fill-opacity="0.2"/>
+  <circle cx="980" cy="500" r="220" fill="#22C55E" fill-opacity="0.14"/>
+  <rect x="72" y="78" width="248" height="40" rx="20" fill="#F97316"/>
+  <text x="100" y="104" fill="#111827" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AUTOMATION PROJECTS</text>
+  <text x="72" y="220" fill="#F9FAFB" font-size="64" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Python 自动化实战项目</text>
+  <text x="72" y="286" fill="#D1D5DB" font-size="28" font-family="Segoe UI, Arial, sans-serif">文件整理、报表生成、会议纪要自动化，一套仓库讲透办公提效</text>
+  <text x="72" y="350" fill="#9CA3AF" font-size="24" font-family="Segoe UI, Arial, sans-serif">适合讲师演示 / 企业培训 / 学员作品集</text>
+  <rect x="72" y="418" width="180" height="54" rx="27" fill="#0B1220" stroke="#374151"/>
+  <rect x="268" y="418" width="180" height="54" rx="27" fill="#0B1220" stroke="#374151"/>
+  <rect x="464" y="418" width="180" height="54" rx="27" fill="#0B1220" stroke="#374151"/>
+  <text x="108" y="452" fill="#F9FAFB" font-size="22" font-family="Segoe UI, Arial, sans-serif">办公场景</text>
+  <text x="304" y="452" fill="#F9FAFB" font-size="22" font-family="Segoe UI, Arial, sans-serif">CLI 工具</text>
+  <text x="500" y="452" fill="#F9FAFB" font-size="22" font-family="Segoe UI, Arial, sans-serif">项目化教学</text>
+</svg>
