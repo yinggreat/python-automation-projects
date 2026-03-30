@@ -30,6 +30,39 @@
 - 如何把原始会议记录整理成可读性更强的 Markdown 文档
 - 如何用 `argparse` 把脚本做成可复用 CLI 工具
 
+## 效果预览
+
+运行销售报表：
+
+```bash
+python src/automation_tools/cli.py sales-report sample_data/sales.csv --output examples/sales_report.md
+```
+
+生成的结果会类似这样：
+
+```md
+# Sales Automation Report
+
+- Total units sold: 160
+- Total revenue: 36031.00
+- Top region: East
+- Top product: Monitor
+```
+
+运行会议纪要整理：
+
+```bash
+python src/automation_tools/cli.py format-notes sample_data/meeting_notes.txt --output examples/meeting_minutes.md
+```
+
+会输出结构化纪要：
+
+```md
+## 待跟进事项
+- 跟进北区客户续费情况，需要在周五前确认负责人。
+- 需要安排一次跨部门同步会议，确认四月活动节奏。
+```
+
 ## 仓库结构
 
 - `src/automation_tools/file_tools.py`：文件整理逻辑
@@ -48,11 +81,24 @@ python src/automation_tools/cli.py sales-report sample_data/sales.csv --output e
 python src/automation_tools/cli.py format-notes sample_data/meeting_notes.txt --output examples/meeting_minutes.md
 ```
 
+## 推荐使用方式
+
+- 如果你是初学者：先从销售报表和纪要整理开始，理解“脚本如何服务业务流程”
+- 如果你是讲师：把 3 个案例拆成 3 节课，每节课都能形成一个完整项目
+- 如果你是职场人：直接把样例替换成自己的数据和会议记录，快速改造成个人工具
+
 ## 为什么这个仓库值得 Star
 
 - 每个案例都能直接跑，适合拿去做教学演示
 - 场景足够贴近办公自动化，容易引发共鸣
 - 代码风格对初学者友好，便于二次扩展
+- 很适合展示“业务理解 + 工具落地 + 教学表达”三项能力
+
+## 常见扩展方向
+
+- 增加 Excel 批处理和文件批量重命名案例
+- 增加邮件通知、日报生成等轻量工作流
+- 为每个案例补充单元测试和截图
 
 ## 适合谁
 
